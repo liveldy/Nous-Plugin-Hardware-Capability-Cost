@@ -1,7 +1,7 @@
-/* 由 tools/snapshot.mjs 生成，勿手改。快照 2026-12-05T12:08:04Z */
+/* 由 tools/snapshot.mjs 生成，勿手改。快照 2026-12-06T12:04:51Z */
 window.HARDWARE_SNAPSHOT = {
  "schema": "hardware-snapshot/1",
- "generatedAt": "2026-12-05T12:08:04Z",
+ "generatedAt": "2026-12-06T12:04:51Z",
  "source": "tools/reference-scores.json",
  "cpu": {
   "metric": "Cinebench R23 多核",
